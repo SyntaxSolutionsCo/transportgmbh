@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+
+<header class="hero" style="background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url('{{ url_for('static', filename='images/bg.webp') }}') no-repeat center center/cover; height: 80vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 0 1rem;">
+    <div class="hero-content">
+        <h1 style="font-size: 3.5rem; margin-bottom: 1rem; color: #f59e0b;">Zuverlässiger Kombi-Transport & Umzüge</h1>
+        <p style="font-size: 1.25rem; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto;">Troja Transport KG – Ihr Experte für sichere Kleinspeditionen, Möbeltransporte und professionelle Umzüge in ganz Deutschland.</p>
+        <a href="{{ url_for('kontakt') }}" class="btn">Unverbindliches Angebot</a>
+    </div>
+</header>
+
+<div class="container">
+    <div style="text-align: center; margin-bottom: 3rem;">
+        <h2 style="color: #0f172a; font-size: 2.2rem; margin-bottom: 1rem;">Unsere Kernkompetenzen</h2>
+        <p style="color: #64748b; max-width: 600px; margin: 0 auto;">Schnell, flexibel und termingerecht – wir bringen Ihre Güter und Ihr Hab und Gut sicher ans Ziel.</p>
+    </div>
+
+    <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+        <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center;">
+            <img src="{{ url_for('static', filename='images/1.jpg') }}" alt="Kombi Transport" style="width: 100%; height: 200px; object-fit: cover; border-radius: 6px; margin-bottom: 1rem;">
+            <h3 style="margin-bottom: 1rem; color: #0f172a;">Kombi- & Warentransporte</h3>
+            <p>Flexible Transportlösungen mit modernen Transportern für eilige Sendungen, Paletten und Stückgut.</p>
+        </div>
+        <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center;">
+            <img src="{{ url_for('static', filename='images/2.jpg') }}" alt="Umzüge" style="width: 100%; height: 200px; object-fit: cover; border-radius: 6px; margin-bottom: 1rem;">
+            <h3 style="margin-bottom: 1rem; color: #0f172a;">Privat- & Firmenumzüge</h3>
+            <p>Stressfreie Umzüge für Wohnungen und Büros inklusive fachgerechtem Ein- und Ausladen.</p>
+        </div>
+        <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center;">
+            <img src="{{ url_for('static', filename='images/3.jpg') }}" alt="Möbeltransport" style="width: 100%; height: 200px; object-fit: cover; border-radius: 6px; margin-bottom: 1rem;">
+            <h3 style="margin-bottom: 1rem; color: #0f172a;">Möbel- & Montageservice</h3>
+            <p>Sicherer Transport von Möbeln und Haushaltsgeräten mit optionalem Trage- und Aufbauservice.</p>
+        </div>
+    </section>
+</div>
+
+{% endblock %}

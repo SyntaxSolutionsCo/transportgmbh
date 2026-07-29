@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+
+<header class="page-header">
+    <span class="badge">Unsere Angebote</span>
+    <h1>Dienstleistungen</h1>
+    <p>Maßgeschneiderte Services rund um Kombi-Transport und Umzug.</p>
+</header>
+
+<div class="container">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+        <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            <span class="badge">Top Service</span>
+            <h3 style="color: #0f172a; margin-bottom: 1rem;">Umzüge & Haushaltsauflösungen</h3>
+            <p>Komplette Planung und Durchführung von privaten Umzügen, WG-Gründungen sowie Wohnungsauflösungen inklusive Entsorgung.</p>
+        </div>
+        <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            <span class="badge">Flexibel</span>
+            <h3 style="color: #0f172a; margin-bottom: 1rem;">Kombi- & Kleinspedition</h3>
+            <p>Schneller Transport von Einzelladungen, Kartons, empfindlichen Geräten und sperrigen Gütern mit unserem geräumigen Transporter.</p>
+        </div>
+        <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            <span class="badge">Sicher</span>
+            <h3 style="color: #0f172a; margin-bottom: 1rem;">Möbel- & Transportservice</h3>
+            <p>Direktabholung im Möbelhaus oder Baumarkt, sicherer Transport nach Hause und fachgerechtes Tragen bis in den Wunschraum.</p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

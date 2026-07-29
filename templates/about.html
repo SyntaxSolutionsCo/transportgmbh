@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+
+<header class="page-header">
+    <span class="badge">Über Troja Transport</span>
+    <h1>Ihr starker Partner für Logistik</h1>
+    <p>Zuverlässigkeit und Erfahrung im Kombi-Transport und bei Umzügen.</p>
+</header>
+
+<div class="container">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+        <div>
+            <span class="badge">Tradition & Qualität</span>
+            <h2 style="color: #0f172a; margin-bottom: 1rem;">Wer wir sind</h2>
+            <p style="margin-bottom: 1rem;">Die **Troja Transport KG** hat sich auf flexible **Kombi-Transporte** und professionelle **Umzüge** spezialisiert. Wo große LKWs an ihre Grenzen stoßen oder zu unflexibel sind, kommen unsere modernen Transporter ins Spiel.</p>
+            <p style="margin-bottom: 1rem;">Egal ob kompletter Haushaltsumzug, Möbeltransport vom Einrichtungshaus oder eilige Express-Lieferung – wir packen an und garantieren eine zuverlässige und sorgfältige Abwicklung.</p>
+            <a href="{{ url_for('kontakt') }}" class="btn">Jetzt anfragen</a>
+        </div>
+        <div>
+            <img src="{{ url_for('static', filename='images/1.jpg') }}" alt="Unser Transporter" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        </div>
+    </div>
+</div>
+
+{% endblock %}

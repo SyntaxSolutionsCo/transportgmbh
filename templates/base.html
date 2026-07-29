@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Troja Transport KG - {{ title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="{{ url_for('home') }}" class="logo">Troja<span>Transport KG</span></a>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="{{ url_for('home') }}" class="{% if request.endpoint == 'home' %}active{% endif %}">Startseite</a></li>
+            <li><a href="{{ url_for('about') }}" class="{% if request.endpoint == 'about' %}active{% endif %}">Über Uns</a></li>
+            <li><a href="{{ url_for('dienstleistungen') }}" class="{% if request.endpoint == 'dienstleistungen' %}active{% endif %}">Dienstleistungen</a></li>
+            <li><a href="{{ url_for('galeire') }}" class="{% if request.endpoint == 'galeire' %}active{% endif %}">Galerie</a></li>
+            <li><a href="{{ url_for('kontakt') }}" class="{% if request.endpoint == 'kontakt' %}active{% endif %}">Kontakt</a></li>
+        </ul>
+
+        <div class="burger" id="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </nav>
+
+    {% block content %}{% endblock %}
+
+    <footer>
+        <p>&copy; 2026 Troja Transport KG. Alle Rechte vorbehalten. | Ihr zuverlässiger Partner für Kombi-Transporte & Umzüge.</p>
+    </footer>
+
+    <!-- JavaScript za pokretanje burger menija -->
+    <script>
+        const burger = document.getElementById('burger');
+        const navLinks = document.getElementById('navLinks');
+
+        burger.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-active');
+        });
+    </script>
+
+</body>
+</html>

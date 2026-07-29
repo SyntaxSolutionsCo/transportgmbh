@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+
+<header class="page-header">
+    <span class="badge">Schreiben Sie uns</span>
+    <h1>Kontaktieren Sie uns</h1>
+    <p>Holen Sie sich jetzt Ihr kostenloses und unverbindliches Angebot ein.</p>
+</header>
+
+<div class="container" style="max-width: 700px;">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            {% for category, message in messages %}
+                <div style="background: #10b981; color: white; padding: 1rem; border-radius: 5px; margin-bottom: 2rem; text-align: center;">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+
+    <form method="POST" style="background: white; padding: 2.5rem; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+        <div style="margin-bottom: 1.5rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Ihr Name / Firmenname</label>
+            <input type="text" name="name" required style="width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 4px;">
+        </div>
+        <div style="margin-bottom: 1.5rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Ihre E-Mail-Adresse</label>
+            <input type="email" name="email" required style="width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 4px;">
+        </div>
+        <div style="margin-bottom: 1.5rem;">
+            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Ihre Nachricht (Umzugdetails, Strecke, Datum)</label>
+            <textarea name="message" rows="5" required style="width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 4px;"></textarea>
+        </div>
+        <button type="submit" class="btn" style="width: 100%; border: none; cursor: pointer; font-size: 1rem;">Anfrage senden</button>
+    </form>
+</div>
+
+{% endblock %}
